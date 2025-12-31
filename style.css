@@ -1,0 +1,173 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Lobster&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    outline: none;
+    }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  /* Gradiente de duas cores (fallback + gradiente) */
+  background-color: #acdef3;
+  background: linear-gradient(135deg, rgba(155, 209, 231, 0.95) 9%, rgba(218, 162, 235, 0.95) 100%);
+}
+
+img { 
+    width: 300px;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 100%;
+}
+
+.titulo {
+    font-family: 'Lobster', cursive;
+    font-size: 56px; 
+    color: #43429b;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+    padding-top: 10px;
+}
+
+p{
+    font-weight: bold;
+    font-size: larger;
+    margin-bottom: 8px;
+}
+.e {
+    color: #1d9732;
+}
+.s {
+    color: #b92315;
+}
+.t {
+    color: #1b3897;}
+
+main {
+    max-width: 550px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 90px; /* reduzido para aproximar o conteúdo do topo */
+}
+
+.resume {
+    display: flex;
+    padding: 10px 0;
+    gap: 40px;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    color: #a81d47;
+
+}
+
+.resume > div {
+    background-color: #d3fafd;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 0px 5px #4aa7ad;
+    border-radius: 10px;
+    padding: 10px;
+    width: 150px;
+    font-weight: bold;
+}
+
+.newItem {
+    display: flex;
+    gap: 10px;
+    align-items: end;
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-weight: bold;
+}
+
+.divDesc, .divType, .divAmount {
+    display: flex;
+    flex-direction: column;
+    color: #0e2379;
+}
+
+.newItem > button {
+    background-color: #2C73D2;
+    color: white;
+    border: none;
+    padding: 0 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    height: 34px;
+}
+
+input, select {
+  padding: 5px;
+  
+}
+
+.divTable {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  
+}
+
+table {
+  width: 98%;
+  padding: 20px 0;
+  border-radius: 5px;
+  
+}
+
+th {
+  text-align: start;
+  border-bottom: inset;
+  border-color: #ffffff;
+  padding-bottom: 5px;
+  color: #922842;
+}
+
+i {
+  font-size: 25px;
+  color: rgb(122, 54, 24);
+}
+
+.bxs-chevron-up-circle {
+  color: #50d867;
+}
+
+.bxs-chevron-down-circle {
+  color: #eb3322;
+}
+
+.columnAction {
+  width: 40px;
+  text-align: center;
+  
+}
+
+.columnAction > button {
+  background: transparent;
+  border: none;
+  
+}
+
+.columnAmount {
+  width: 30%;
+  
+}
+
+.columnType {
+  width: 80px;
+  text-align: center;
+  
+}
